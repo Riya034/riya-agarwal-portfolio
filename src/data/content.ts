@@ -228,11 +228,6 @@ export const achievements = [
     title: "Academic excellence",
     detail: "9.70 CGPA in fifth semester — among Top 3 in CSE.",
   },
-  {
-    year: "2026",
-    title: "NMIT Hacks 2026",
-    detail: "Organizer of a national-level hackathon with 3,000+ participants.",
-  },
 ];
 
 export const certifications = [
