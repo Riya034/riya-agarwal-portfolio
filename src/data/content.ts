@@ -228,6 +228,11 @@ export const achievements = [
     title: "Academic excellence",
     detail: "9.70 CGPA in fifth semester — among Top 3 in CSE.",
   },
+  {
+  year: "2023",
+  title: "JEE Main",
+  detail: "Secured 94 percentile, ranking among the top 6% of candidates nationwide.",
+},
 ];
 
 export const certifications = [
